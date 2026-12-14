@@ -46,7 +46,7 @@ on:
         description: 'true = build the tree UNMODIFIED (no docker.config, no injected fragment). A control: proves whether the tree itself boots the ROM before blaming our options.'
         required: false
         type: string
-        default: 'false'
+        default: 'true'
       enable_tracing:
         description: 'true = add FTRACE/TRACING/UPROBE_EVENTS/BPF_EVENTS. Off by default: KameOS''s own working kernel has tracing entirely disabled, so this is NOT needed to satisfy bpfloader, and it breaks trees that never compiled with it.'
         required: false
