@@ -467,6 +467,7 @@ jobs:
           cat > /tmp/ikconfig.config <<'FRAG'
           CONFIG_LOCALVERSION="${{ inputs.localversion }}"
           # CONFIG_LOCALVERSION_AUTO is not set
+          # CONFIG_LLVM_POLLY is not set
           CONFIG_IKCONFIG=y
           CONFIG_IKCONFIG_PROC=y
           CONFIG_KALLSYMS=y
